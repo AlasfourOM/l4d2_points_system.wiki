@@ -10,6 +10,4 @@ For more information [GitHub - L4D2_Points_System](https://github.com/AlasfourOM
 
 Contact: `Discord: AlasfourOM#6007`
 
-YouTube: [L4D2 Points System Video](https://www.youtube.com/watch?v=gwwMLLvpXq0)
-
 Test Server Using This Plugin: `steam://connect/l4d2storm.ddns.net`
