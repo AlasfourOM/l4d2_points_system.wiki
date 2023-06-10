@@ -10,9 +10,9 @@ For more information [GitHub - L4D2_Points_System](https://github.com/AlasfourOM
 
 Contact: `Discord: AlasfourOM#6007`
 
-Test Server Using This Plugin: `steam://connect/l4d2storm.ddns.net`
-
 Servers With This Plugin:
+
+`steam://connect/l4d2storm.ddns.net`
 
 `188.34.204.210:27015`
 
