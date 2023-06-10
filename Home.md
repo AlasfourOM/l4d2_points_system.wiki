@@ -14,4 +14,12 @@ Test Server Using This Plugin: `steam://connect/l4d2storm.ddns.net`
 
 Servers With This Plugin:
 
-[steam://connect/188.34.204.210:27015](steam://connect/188.34.204.210:27015)
+`188.34.204.210:27015`
+
+`188.34.204.210:27016`
+
+`188.34.204.210:27017`
+
+`188.34.204.210:27018`
+
+`188.34.204.210:27019`
