@@ -7,19 +7,6 @@ For more information [GitHub - L4D2_Points_System](https://github.com/AlasfourOM
 
 ![Image](https://gcdnb.pbrd.co/images/pDCKEaDIwInV.png?o=1)
 
+Test Server With This Plugin: `steam://connect/l4d2storm.ddns.net`
 
 Contact: `Discord: AlasfourOM#6007`
-
-Servers With This Plugin:
-
-`steam://connect/l4d2storm.ddns.net`
-
-`188.34.204.210:27015`
-
-`188.34.204.210:27016`
-
-`188.34.204.210:27017`
-
-`188.34.204.210:27018`
-
-`188.34.204.210:27019`
